@@ -79,3 +79,52 @@ INSERT INTO dbo.Table_Vaccinations (pet_id, vaccine_name, applied_date) VALUES
     (1, N'Karma', '2026-10-15'),
     (2, N'Kuduz', '2026-11-01');
 GO
+USE EvcilHayvanTakipDB;
+GO
+
+CREATE OR ALTER PROCEDURE dbo.sp_Pets_Listele
+AS
+BEGIN
+    SELECT * FROM dbo.Table_Pets;
+END;
+GO
+
+CREATE OR ALTER PROCEDURE dbo.sp_Pet_Ekle
+    @owner_id INT,
+    @pet_name NVARCHAR(100),
+    @species NVARCHAR(50),
+    @weight_kg DECIMAL(10,2),
+    @status NVARCHAR(50)
+AS
+BEGIN
+    INSERT INTO dbo.Table_Pets (owner_id, pet_name, species, weight_kg, status)
+    VALUES (@owner_id, @pet_name, @species, @weight_kg, @status);
+END;
+GO
+
+CREATE OR ALTER PROCEDURE dbo.sp_Pet_Guncelle
+    @pet_id INT,
+    @owner_id INT,
+    @pet_name NVARCHAR(100),
+    @species NVARCHAR(50),
+    @weight_kg DECIMAL(10,2),
+    @status NVARCHAR(50)
+AS
+BEGIN
+    UPDATE dbo.Table_Pets
+    SET owner_id = @owner_id,
+        pet_name = @pet_name,
+        species = @species,
+        weight_kg = @weight_kg,
+        status = @status
+    WHERE pet_id = @pet_id;
+END;
+GO
+
+CREATE OR ALTER PROCEDURE dbo.sp_Pet_Sil
+    @pet_id INT
+AS
+BEGIN
+    DELETE FROM dbo.Table_Pets WHERE pet_id = @pet_id;
+END;
+GO
