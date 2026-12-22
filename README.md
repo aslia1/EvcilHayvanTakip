@@ -32,7 +32,7 @@ Tüm tablolar `owner_id` ve `pet_id` üzerinden yabancı anahtarlarla birbirine 
 
 ### Veritabanı Diyagramı
 
-![Veritabanı Diyagramı](assets/diagram.png)[cite: 17]
+![Veritabanı Diyagramı](Ekran görüntüsü 2026-12-22 113753.png)[cite: 17]
 
 ## ⚙️ Teknik Özellikler
 
