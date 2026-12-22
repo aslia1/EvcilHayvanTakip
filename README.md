@@ -5,7 +5,7 @@ Patili dostların sahip bilgilerini, sağlık/kayıt durumlarını ve randevular
 ## ✨ Neler Yapıyor?
 - **Sahip ve hayvan kayıtlarını bir arada tutar:** Her dostun sahibini ve temel bilgilerini ilişkili yapıda saklar.
 - **Randevu akışını otomatikleştirir:** Yeni randevu eklendiğinde veritabanı trigger'ı devreye girer ve ilgili hayvanın durumunu otomatik olarak *Randevulu* yapar.
-- **Özet ve CRUD işlemlerini hızlandırır:** Listeleme, ekleme, güncelleme, silme ve özet alma işlerini Stored Procedure'lar üzerinden yürütür.
+- **Özet ve CRUD işlemlerini hızlandırır:** Listeleme, ekleme, güncelleme, silme işlerini Stored Procedure'lar üzerinden yürütür.
 
 ## 🛠️ Kullanılan Teknolojiler
 - C# Windows Forms
