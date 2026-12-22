@@ -60,7 +60,7 @@ Tüm tablolar `owner_id` ve `pet_id` üzerinden yabancı anahtarlarla birbirine 
 
 ### Ana Sayfa
 
-![Ana Sayfa](assets/anasayfa.jpg)[cite: 3]
+![Ana Sayfa]()Ekran görüntüsü 2026-12-22 140735.png[cite: 3]
 
 ## 📁 Proje Dosyaları
 
