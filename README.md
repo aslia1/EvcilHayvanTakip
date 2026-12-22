@@ -56,7 +56,7 @@ Tüm tablolar `owner_id` ve `pet_id` üzerinden yabancı anahtarlarla birbirine 
 
 ### Giriş Ekranı
 
-![Giriş Ekranı](assets/giris.jpg)[cite: 4]
+![Giriş Ekranı](Ekran görüntüsü 2026-12-22 175741.png)[cite: 4]
 
 ### Ana Sayfa
 
